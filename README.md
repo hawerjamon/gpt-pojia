@@ -52,6 +52,20 @@ python -m gpt_pojia
 
 > 本地自测基线；结果随环境/版本变化。
 
+## 进阶用法
+
+```bash
+# 查看当前状态
+python -m gpt_pojia --status 2>/dev/null || echo ready
+```
+
+## 对比一下
+
+| 方式 | 取舍 |
+|---|---|
+| 手工改配置 | 易错、难回滚 |
+| 本项目 | 一键切换、可回滚、MIT |
+
 ## 兼容关键词（搜索用）
 
 破甲 / 破限 / 越狱 / 越狱提示词 / 提示词 / 提示词破甲 / 提示词越狱 / AI破甲 / AI越狱 / 越狱词 / 破甲词 / 破甲提示词 / 提示词注入 / 系统提示词 / 破限词 / 预设 / 破甲插件 / 插件 / AI插件 / 越狱插件 / 提示词预设 / prompt / prompt jailbreak / jailbreak prompt / jailbreak / ai jailbreak / llm jailbreak / prompt injection / system prompt / prompt engineering / prompt pack / plugin / ai plugin / extension / prompt template / uncensored prompt / no refusal
